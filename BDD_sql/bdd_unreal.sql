@@ -74,3 +74,10 @@ INSERT INTO jeux_roles (nom_jeu) VALUES
 ('Magic');
  
 -- 3. UTILISATEUR SQL ET DONNÉES DE TEST
+
+CREATE USER 'user_unreal_g1'@'localhost' IDENTIFIED BY '1234';
+    GRANT SELECT,INSERT,UPDATE,DELETE ON bdd_unreal_groupe1.* TO 'user_unreal_g1'@'localhost';
+
+INSERT INTO jouer (id_participant,id_jeu) VALUES (1,1), (1,2), (1,3), (2,1), (2,2), (3,1), (3,2);
+
+INSERT INTO utilisateurs (login, mot_de_passe, role) VALUES ('admin', 'admin123', 'admin');
