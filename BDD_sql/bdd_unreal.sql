@@ -16,7 +16,6 @@ CREATE TABLE participants (
     telephone VARCHAR(15),
     ville VARCHAR(50),
     mail VARCHAR(100),
-    resume TEXT
 );
 -- 2. INSERTIONS
  
