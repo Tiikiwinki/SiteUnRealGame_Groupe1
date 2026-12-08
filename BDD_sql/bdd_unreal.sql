@@ -22,7 +22,7 @@ CREATE TABLE participants (
 CREATE TABLE jeux_roles (
     id_jeu INT AUTO_INCREMENT PRIMARY KEY,
     nom_jeu VARCHAR(50) NOT NULL,
-    theme_jeu VARCHAR(50) NOT NULL,
+    theme_jeu VARCHAR(50),
     description TEXT
 );
 
