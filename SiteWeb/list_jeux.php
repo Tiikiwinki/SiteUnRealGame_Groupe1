@@ -11,7 +11,7 @@ foreach ($jeux as $jeu) {
 
 ?>
 
-<div class="container">
+<div class="container my-5" data-bs-theme="dark">
     <h1>Liste et Thèmes des jeux</h1>
    <!-- Partie 1 : la barre d'onglets -->
 <ul class="nav nav-tabs" role="tablist">
