@@ -33,7 +33,7 @@ Technologies : PHP 8 + PDO, MySQL (WampServer, phpMyAdmin), Bootstrap 5.3 (via C
 
 ## Répartition des tâches
 
-### 1. Maxime – Connexion PDO + base de données (US 2.1) + chef de projet
+### 1. Maxime – Connexion PDO + base de données (US 2.1) + mentions légales RGPD (US 2.2) + chef de projet
 **À faire en premier : Mario en a besoin pour le catalogue.**
 - **Mettre à jour `BDD_sql/bdd_unreal.sql`** :
   - Donner un thème à chacun des 14 jeux (colonne `theme_jeu`). Le sujet n'en fournit pas : l'équipe choisit 4 à 6 thèmes larges (par exemple Horreur, Fantasy, Historique, Aventure / Pulp, Science-fiction / Uchronie), après une vérification rapide du genre de chaque jeu. Le plus propre est de modifier directement l'INSERT des jeux pour ajouter `theme_jeu` (et éventuellement une courte `description`), afin qu'un nouvel import du script redonne une base complète.
@@ -46,17 +46,19 @@ Technologies : PHP 8 + PDO, MySQL (WampServer, phpMyAdmin), Bootstrap 5.3 (via C
   - bloc `try / catch` qui affiche un message d'erreur simple et arrête le script.
 - Tester `cnx.php` avec une petite page de test (une requête `SELECT COUNT(*) FROM jeux_roles`), puis supprimer la page de test.
 - Commits : « Thèmes des jeux + mot de passe SQL » puis « Connexion PDO cnx.php ».
+- `SiteWeb/mentions_legales.php` (utilise le header et le footer) :
+  - éditeur du site (association RPG-PLAYERS, Lackrum, Calvados) et hébergeur ;
+  - **politique de confidentialité RGPD** : quelles données sont collectées à l'inscription (nom, prénom, sexe, date de naissance, téléphone, ville, mail), **pourquoi** (finalité : gérer les inscriptions au festival), **combien de temps** on les garde (durée de conservation), et **les droits** (accès, rectification, suppression, avec un contact pour les exercer).
+- Commit : « Mentions légales RGPD ».
 - Chef de projet : cartes Trello du Sprint 2, suivi de l'équipe et mini-fiche n°2.
 
-### 2. Adrien – Header, footer, charte graphique et RGPD (US 2.2)
+### 2. Adrien – Header, footer et charte graphique (US 2.2)
 **À pousser en premier (dans les 30 premières minutes) : toutes les pages l'utilisent.**
 - `Includes/header.php` : début du HTML (`<!DOCTYPE html>`, `<head>` avec `meta charset`, `meta viewport`, le titre, le CSS de Bootstrap 5.3 via CDN et `../CSS/style.css`), puis la **barre de navigation Bootstrap** (composant *Navbar* de la documentation) avec les liens : Accueil (`index.php`), Jeux (`list_jeux.php`), Mentions légales (`mentions_legales.php`).
 - `Includes/footer.php` : pied de page avec © RPG-PLAYERS, un lien vers `mentions_legales.php`, le script JS de Bootstrap (*bundle*, nécessaire pour le menu mobile et les onglets de Mario), puis la fermeture de `</body></html>`.
 - `CSS/style.css` : les couleurs et la police du site (la charte graphique), en gardant quelque chose de simple.
-- `SiteWeb/mentions_legales.php` (utilise le header et le footer) :
-  - éditeur du site (association RPG-PLAYERS, Lackrum, Calvados) et hébergeur ;
-  - **politique de confidentialité RGPD** : quelles données sont collectées à l'inscription (nom, prénom, sexe, date de naissance, téléphone, ville, mail), **pourquoi** (finalité : gérer les inscriptions au festival), **combien de temps** on les garde (durée de conservation), et **les droits** (accès, rectification, suppression, avec un contact pour les exercer).
-- Commits : « Header et footer Bootstrap » puis « Mentions légales RGPD ».
+- `SiteWeb/mentions_legales.php` : **repris par Maxime** (voir sa partie).
+- Commit : « Header et footer Bootstrap ».
 
 ### 3. Lucas – Page d'accueil du festival (US 2.3)
 - `SiteWeb/index.php` (utilise le header et le footer) :
@@ -86,7 +88,7 @@ Technologies : PHP 8 + PDO, MySQL (WampServer, phpMyAdmin), Bootstrap 5.3 (via C
 | 0h00 – 0h30 | Maxime | Thèmes + mot de passe dans le SQL, push, puis tout le monde réimporte la base |
 | 0h00 – 0h30 | Lucas / Mario | Textes et images / requête testée dans phpMyAdmin |
 | 0h30 – 1h00 | Maxime | `cnx.php`, push |
-| 1h00 – 3h00 | Tous | Chacun sa page (mentions légales, index, list_jeux), commits réguliers |
+| 1h00 – 3h00 | Tous | Maxime : mentions légales ; Adrien : CSS ; Lucas : index ; Mario : list_jeux. Commits réguliers |
 | 3h00 – 3h30 | Tous | `git pull`, tests croisés : on navigue sur tout le site depuis un seul PC |
 | 3h30 – 4h00 | Tous | Sprint Review, démo et mini-fiche n°2 |
 
