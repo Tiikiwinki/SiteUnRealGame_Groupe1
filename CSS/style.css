@@ -24,3 +24,19 @@ footer a {
 h1, h2, h3 {
     color: 	#c9a227;
 }
+/* Onglets du catalogue : doré au lieu du bleu Bootstrap */
+.nav-tabs .nav-link {
+    color: #c9a227;
+}
+
+/* Au survol de la souris : texte clair */
+.nav-tabs .nav-link:hover {
+    color: #f5efe0;
+}
+
+/* Onglet sélectionné : fond doré, texte sombre */
+.nav-tabs .nav-link.active {
+    color: #1c1917;
+    background-color: #c9a227;
+    border-color: #c9a227;
+}
