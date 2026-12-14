@@ -39,17 +39,19 @@ SiteUnRealGame_Groupe1/
 2. Dans phpMyAdmin, importer le script `BDD_sql/bdd_unreal.sql` : il crée la base `bdd_unreal_groupe1`, le jeu d'essai et le compte SQL `user_unreal_g1`.
 3. Ouvrir `http://localhost/SiteUnRealGame_Groupe1/SiteWeb/index.php`.
 
+> Si la page affiche une erreur **IIS** (« Erreur HTTP 404.0 »), le port 80 est déjà occupé par IIS : passer WampServer sur le port 8080 (clic gauche sur l'icône WAMP > Apache > Utiliser un port autre que 80) et ouvrir `http://localhost:8080/...`.
+
 ## Suivi des sprints
 
-| Sprint | Objectif | Statut |
-|---|---|---|
-| 1 | Organisation, arborescence, base de données, compte SQL dédié | En cours |
-| 2 | – | À venir |
-| 3 | – | À venir |
-| 4 | – | À venir |
-| 5 | – | À venir |
-| 6 | Soutenance | À venir |
+| Sprint | Objectif | Statut | Compte-rendu |
+|---|---|---|---|
+| 1 | Organisation (Trello, GitHub), arborescence, base de données, compte SQL dédié | ✅ Terminé | [Mini-fiche 1](docs/Mini_fiche%20Sprint1%20Groupe1.docx) |
+| 2 | Connexion PDO, header/footer Bootstrap, mentions légales RGPD, page d'accueil, catalogue des jeux par thème | ✅ Terminé | [Mini-fiche 2](docs/Mini_fiche%20Sprint2%20Groupe1.docx) |
+| 3 | – | À venir | |
+| 4 | – | À venir | |
+| 5 | – | À venir | |
+| 6 | Soutenance | À venir | |
 
 ## Crédits images
 
-Images libres de droits (Unsplash, Pixabay, Pexels) : les sources seront listées ici.
+Images utilisées : `Images/image1jeux.jpg`, `Images/image2jeux.jpg` (sources à préciser).
