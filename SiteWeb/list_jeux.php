@@ -12,7 +12,7 @@ foreach ($jeux as $jeu) {
 ?>
 
 <div class="container my-5" data-bs-theme="dark">
-    <h1>Liste et Thèmes des jeux</h1>
+    <h1>Liste et Thèmes des jeux de Ratdrien </h1>
    <!-- Partie 1 : la barre d'onglets -->
 <ul class="nav nav-tabs" role="tablist">
 <?php $i = 0; foreach ($jeux_par_theme as $theme => $liste_jeux) { ?>
