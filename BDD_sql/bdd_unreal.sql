@@ -57,21 +57,21 @@ CREATE TABLE utilisateurs (
 ('DUGRET', 'Marilyne', 'F', '2004-03-04', '01 25 36 45 33', 'Paris', 'dugretm@gmail.com'),
 ('ENALLIER', 'Mustapha', 'M', '2004-05-01', '01 78 56 48 95', 'Paris', 'enallierm@gmail.com');
 
-INSERT INTO jeux_roles (nom_jeu) VALUES
-('Château Falkenstein'),
-('L''Appel de Cthulhu'),
-('Tenebrae'),
-('Deadlands'),
-('WarsaW'),
-('Terra Incognita : Voyages aux pays de nulle part'),
-('Cold City'),
-('La Brigade Chimérique'),
-('Keltia'),
-('Qin'),
-('Aventures dans le Monde Intérieur'),
-('Yggdrasill'),
-('Les Lames du Cardinal'),
-('Magic');
+INSERT INTO jeux_roles (nom_jeu, theme_jeu) VALUES
+('Château Falkenstein', 'Fantastique'),
+('L''Appel de Cthulhu', 'Horreur'),
+('Tenebrae', 'Fantastique'),
+('Deadlands', 'Horreur'),
+('WarsaW', 'Science-Fiction'),
+('Terra Incognita : Voyages aux pays de nulle part', 'Fantastique'),
+('Cold City', 'Science-Fiction'),
+('La Brigade Chimérique', 'Fantastique'),
+('Keltia', 'Fantastique'),
+('Qin', 'Historique'),
+('Aventures dans le Monde Intérieur', 'Fantastique'),
+('Yggdrasill', 'Fantastique'),
+('Les Lames du Cardinal', 'Fantastique'),
+('Magic', 'Fantastique');
  
 -- 3. UTILISATEUR SQL ET DONNÉES DE TEST
 
