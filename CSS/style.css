@@ -1,0 +1,26 @@
+body {
+    background-color: #1c1917;
+    color: #f5efe0;
+    font-family: Georgia, serif;
+}
+
+.navbar {
+    background-color: #2b1d14;
+}
+
+.navbar-brand {
+    color: #c9a227;
+}
+
+footer {
+    background-color: #14100d;
+    color: #f5efe0;
+}
+
+footer a {
+    color: #c9a227;
+}
+
+h1, h2, h3 {
+    color: 	#c9a227;
+}
