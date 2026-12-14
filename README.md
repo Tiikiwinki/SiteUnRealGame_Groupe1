@@ -6,12 +6,12 @@ Projet BTS SIO 1ʳᵉ année – Bloc 1, réalisé en méthode Agile (6 sprints 
 
 ## Équipe – Groupe 1
 
-| Membre | Rôle au Sprint 1 |
-|---|---|
-| Maxime Gohel | Chef de projet / Git (dépôt, arborescence, README, Trello) |
-| Adrien Gautier | Structure de la base de données (tables) |
-| Lucas Quesnel | Jeu d'essai (insertion des données) |
-| Mario Varga | Sécurité SQL (compte dédié) + tests |
+| Membre | Sprint 1 | Sprint 2 |
+|---|---|---|
+| Maxime Gohel | Chef de projet / Git (dépôt, arborescence, README, Trello) | Thèmes des jeux, `cnx.php`, mentions légales RGPD |
+| Adrien Gautier | Structure de la base de données (tables) | Header, footer, charte graphique CSS |
+| Lucas Quesnel | Jeu d'essai (insertion des données) | Page d'accueil `index.php` |
+| Mario Varga | Sécurité SQL (compte dédié) + tests | Catalogue des jeux `list_jeux.php` |
 
 ## Technologies
 
