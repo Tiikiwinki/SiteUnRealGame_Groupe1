@@ -40,3 +40,16 @@ h1, h2, h3 {
     background-color: #c9a227;
     border-color: #c9a227;
 }
+/* Bouton "Découvrir les jeux" : fond sombre, bordure grise, texte clair */
+.btn-festival {
+    background-color: #212529;
+    color: #f5efe0;
+    border: 1px solid #495057;
+}
+
+/* Au survol : texte et bordure dorés */
+.btn-festival:hover {
+    background-color: #212529;
+    color: #c9a227;
+    border-color: #c9a227;
+}

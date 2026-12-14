@@ -27,7 +27,7 @@ require_once '../Includes/header.php';
         <li>Ouverture : le 20 mars à 10h00</li>
         <li>Lieu : dans les locaux de l'association RPG-PLAYERS, à Lackrum (Calvados)</li>
       </ul>
-      <a href="list_jeux.php" class="btn btn-light btn-lg">Découvrir les jeux</a>
+      <a href="list_jeux.php" class="btn btn-festival btn-lg">Découvrir les jeux</a>
     </div>
   </div>
 </div>
