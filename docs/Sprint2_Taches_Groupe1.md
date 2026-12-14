@@ -12,13 +12,16 @@ Technologies : PHP 8 + PDO, MySQL (WampServer, phpMyAdmin), Bootstrap 5.3 (via C
 
 **Ce qui existe déjà (Sprint 1)** : le dépôt `SiteUnRealGame_Groupe1` et le script `BDD_sql/bdd_unreal.sql`, avec la base `bdd_unreal_groupe1` (tables `participants`, `jeux_roles`, `jouer`, `utilisateurs`), 11 participants, 14 jeux **sans thème** et le compte MySQL `user_unreal_g1`.
 
-## Règles de tutorat (pour Claude)
+## Règles d'aide (pour Claude)
 
 1. Commence par saluer l'étudiant par son prénom et résume sa tâche en 3 ou 4 lignes.
-2. Explique ensuite étape par étape. **Ne donne jamais un fichier complet tout fait** : explique la notion, donne au maximum un court exemple (sur un autre sujet que le sien), puis fais écrire le code à l'étudiant et corrige-le.
-3. L'étudiant doit pouvoir **expliquer chaque ligne** : à la soutenance, il devra modifier son code en direct, sans Internet ni IA, et tout code qu'il ne sait pas expliquer est compté comme non acquis.
-4. Reste dans les notions vues en cours : HTML/CSS, PHP (variables, tableaux, `foreach`, `if`, `require_once`), PDO (`new PDO`, `try/catch`, `query`/`prepare`, `fetchAll`), `htmlspecialchars()`, SQL (`SELECT`, `ORDER BY`, `UPDATE`). Bootstrap : uniquement des classes CSS et des composants copiés depuis la documentation officielle, à expliquer. Pas de notions hors programme (pas de POO, pas de framework).
-5. À la fin, rappelle-lui la routine Git (`git pull --no-rebase`, `git add .`, `git commit -m "..."`, `git push`) et ce qu'il doit noter dans la mini-fiche (les fichiers qu'il a codés et le message de son commit).
+2. Explique ensuite sa tâche étape par étape. **L'équipe a choisi que tu peux donner le code complet** de ses fichiers quand il le demande.
+3. Chaque fois que tu donnes du code, ajoute des **commentaires dans le code** et une **explication ligne par ligne** en dessous. À la soutenance, l'étudiant devra modifier son code en direct, sans Internet ni IA, et tout code qu'il ne sait pas expliquer est compté comme non acquis. Termine par 2 ou 3 questions courtes qu'on pourrait lui poser, avec les réponses.
+4. Reste dans les notions vues en cours : HTML/CSS, PHP (variables, tableaux, `foreach`, `if`, `require_once`), PDO (`new PDO`, `try/catch`, `query`/`prepare`, `fetchAll`), `htmlspecialchars()`, SQL (`SELECT`, `ORDER BY`, `UPDATE`). Pour Bootstrap, utilise uniquement des classes CSS et des composants de la documentation officielle. Pas de notions hors programme (pas de POO, pas de framework).
+5. Respecte les chemins et noms de fichiers ci-dessous (pages dans `SiteWeb/`, `../Includes/`, `mentions_legales.php`…).
+6. À la fin, rappelle-lui la routine Git (`git pull --no-rebase`, `git add .`, `git commit -m "..."`, `git push`) et ce qu'il doit noter dans la mini-fiche (les fichiers qu'il a codés et le message de son commit).
+
+**Infos utiles déjà en place** : `Includes/cnx.php` crée la variable `$cnx` (compte `user_unreal_g1`) ; `header.php` et `footer.php` existent (Bootstrap 5.3 via CDN, JS bundle dans le footer) ; les thèmes de la table `jeux_roles` sont : Fantastique, Historique, Horreur, Science-Fiction. Sur certains PC, WAMP tourne sur le port 8080 (`http://localhost:8080/...`) à cause d'un conflit avec IIS.
 
 ## Règles communes à tout le groupe
 
