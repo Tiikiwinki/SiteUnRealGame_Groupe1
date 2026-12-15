@@ -38,7 +38,7 @@ if (selectJeu && listeInscrits) {
                 inscrits.forEach(function (inscrit) {
                     const li = document.createElement('li');
                     li.className = 'list-group-item';
-                    li.textContent = inscrit.prenom + ' ' + inscrit.nom; // textContent = pas de faille XSS
+                    li.textContent = inscrit.prenom + ' ' + inscrit.nom;
                     ul.appendChild(li);
                 });
                 listeInscrits.appendChild(ul);
