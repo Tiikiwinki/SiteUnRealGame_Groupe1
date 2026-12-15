@@ -75,7 +75,7 @@ INSERT INTO jeux_roles (nom_jeu, theme_jeu) VALUES
  
 -- 3. UTILISATEUR SQL ET DONNÉES DE TEST
 
-CREATE USER 'user_unreal_g1'@'localhost' IDENTIFIED BY '1234';
+CREATE USER 'user_unreal_g1'@'localhost' IDENTIFIED BY 'AZER123';
     GRANT SELECT,INSERT,UPDATE,DELETE ON bdd_unreal_groupe1.* TO 'user_unreal_g1'@'localhost';
 
 INSERT INTO jouer (id_participant,id_jeu) VALUES (1,1), (1,2), (1,3), (2,1), (2,2), (3,1), (3,2);
