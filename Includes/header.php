@@ -22,6 +22,10 @@
         <li class="nav-item">
           <a class="nav-link" href="list_jeux.php">Jeux</a>
         </li>
+        <!-- Nouveau lien vers la page d'inscription -->
+        <li class="nav-item">
+          <a class="nav-link" href="inscription.php">Inscription</a>
+        </li>
         <li class="nav-item">
           <a class="nav-link" href="mentions_legales.php">Mentions légales</a>
         </li>
