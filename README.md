@@ -6,12 +6,12 @@ Projet BTS SIO 1ʳᵉ année – Bloc 1, réalisé en méthode Agile (6 sprints 
 
 ## Équipe – Groupe 1
 
-| Membre | Sprint 1 | Sprint 2 |
-|---|---|---|
-| Maxime Gohel | Chef de projet / Git (dépôt, arborescence, README, Trello) | Thèmes des jeux, `cnx.php`, mentions légales RGPD |
-| Adrien Gautier | Structure de la base de données (tables) | Header, footer, charte graphique CSS |
-| Lucas Quesnel | Jeu d'essai (insertion des données) | Page d'accueil `index.php` |
-| Mario Varga | Sécurité SQL (compte dédié) + tests | Catalogue des jeux `list_jeux.php` |
+| Membre | Sprint 1 | Sprint 2 | Sprint 3 |
+|---|---|---|---|
+| Maxime Gohel | Chef de projet / Git (dépôt, arborescence, README, Trello) | Thèmes des jeux, `cnx.php`, mentions légales RGPD | Inscrits par jeu en AJAX (`ajax_inscrits.php`, `fetch`) |
+| Adrien Gautier | Structure de la base de données (tables) | Header, footer, charte graphique CSS | Formulaire `inscription.php` + validation JS |
+| Lucas Quesnel | Jeu d'essai (insertion des données) | Page d'accueil `index.php` | Contrôle PHP, insertion et justificatif (`traitement_inscription.php`) |
+| Mario Varga | Sécurité SQL (compte dédié) + tests | Catalogue des jeux `list_jeux.php` | Absent |
 
 ## Technologies
 
@@ -47,7 +47,7 @@ SiteUnRealGame_Groupe1/
 |---|---|---|---|
 | 1 | Organisation (Trello, GitHub), arborescence, base de données, compte SQL dédié | ✅ Terminé | [Mini-fiche 1](docs/Mini_fiche%20Sprint1%20Groupe1.docx) |
 | 2 | Connexion PDO, header/footer Bootstrap, mentions légales RGPD, page d'accueil, catalogue des jeux par thème | ✅ Terminé | [Mini-fiche 2](docs/Mini_fiche%20Sprint2%20Groupe1.docx) |
-| 3 | – | À venir | |
+| 3 | Inscription multi-jeux, double validation JS + PHP, inscrits par jeu en AJAX | ✅ Terminé | [Mini-fiche 3](docs/Mini_fiche%20Sprint3%20Groupe1.docx) |
 | 4 | – | À venir | |
 | 5 | – | À venir | |
 | 6 | Soutenance | À venir | |
