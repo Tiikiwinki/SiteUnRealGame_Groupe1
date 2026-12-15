@@ -40,6 +40,26 @@ foreach ($jeux as $jeu) {
 <?php $i++; } ?>
 </div>
 </div>
+<?php
+$requeteSelect = $cnx->query('SELECT id_jeu, nom_jeu FROM jeux_roles ORDER BY nom_jeu');
+$listeJeux = $requeteSelect->fetchAll();
+?>
+
+<div class="container my-5">
+    <h2>Qui joue à quoi ?</h2>
+    <label for="select-jeu" class="form-label">Choisissez un jeu pour voir ses inscrits :</label>
+
+    <select id="select-jeu" class="form-select mb-3">
+        <option value="">-- Choisissez un jeu --</option>
+        <?php foreach ($listeJeux as $jeu) { ?>
+            <option value="<?php echo $jeu['id_jeu']; ?>">
+                <?php echo htmlspecialchars($jeu['nom_jeu']); ?>
+            </option>
+        <?php } ?>
+    </select>
+
+    <div id="liste-inscrits"></div>
+</div>
 
 <?php require_once '../Includes/footer.php'; ?>
 
